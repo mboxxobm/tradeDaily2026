@@ -1,0 +1,60 @@
+日時,テキスト
+2026-12-02 09:07:04,Order 3879663456 for symbol TSE:7974 has been executed at price 8598 for 300 units
+2026-12-02 09:04:34,Order 3879663456 successfully placed
+2026-12-02 09:04:34,Modify position for symbol TSE:7974 with TP 8599
+2026-12-02 09:04:28,Order 3879663234 for symbol TSE:7974 has been executed at price 8653 for 300 units
+2026-12-02 09:04:28,Call to place market order to sell 300 units of symbol TSE:7974 
+2026-12-02 09:02:10,Order 3879657443 for symbol TSE:7564 has been executed at price 5410 for 100 units
+2026-12-02 09:02:10,Call to place market order to buy 100 units of symbol TSE:7564 
+2026-12-02 09:01:35,Order 3879655613 for symbol TSE:4570 has been executed at price 884 for 100 units
+2026-12-02 09:01:34,Call to place market order to buy 100 units of symbol TSE:4570 
+2026-12-01 22:53:29,Order 3876952365 for symbol OANDA:JP225YJPY has been executed at price 60859.0 for 30 units
+2026-12-01 22:53:29,Call to place market order to sell 30 units of symbol OANDA:JP225YJPY 
+2026-12-01 13:14:14,Order 3875218959 for symbol TSE:285A has been executed at price 9552 for 100 units
+2026-12-01 13:14:14,Call to place market order to sell 100 units of symbol TSE:285A 
+2026-12-01 13:08:51,Order 3875207010 for symbol TSE:285A has been executed at price 9594 for 100 units
+2026-12-01 13:08:51,Call to place market order to buy 100 units of symbol TSE:285A 
+2026-12-01 12:38:14,Order 3875106752 for symbol OANDA:JP225YJPY has been executed at price 60426.0 for 10 units
+2026-12-01 12:38:14,Call to place market order to buy 10 units of symbol OANDA:JP225YJPY 
+2026-12-01 11:07:49,Order 3874794349 for symbol OANDA:JP225YJPY has been executed at price 60286.0 for 10 units
+2026-12-01 11:07:49,Call to place market order to buy 10 units of symbol OANDA:JP225YJPY 
+2026-12-01 11:07:47,Order 3874794269 for symbol OANDA:JP225YJPY has been executed at price 60286.0 for 10 units
+2026-12-01 11:07:47,Call to place market order to buy 10 units of symbol OANDA:JP225YJPY 
+2026-12-01 11:07:45,Order 3874794149 for symbol OANDA:JP225YJPY has been executed at price 60286.0 for 10 units
+2026-12-01 11:07:45,Call to place market order to buy 10 units of symbol OANDA:JP225YJPY 
+2026-12-01 11:03:26,Order 3874777983 for symbol TSE:7974 has been executed at price 8639 for 600 units
+2026-12-01 11:03:26,Call to place market order to sell 600 units of symbol TSE:7974 
+2026-12-01 10:58:07,Order 3874759502 for symbol TSE:7974 has been executed at price 8613 for 300 units
+2026-12-01 10:58:07,Call to place market order to buy 300 units of symbol TSE:7974 
+2026-12-01 10:55:33,Order 3874746574 for symbol TSE:7974 has been executed at price 8629 for 300 units
+2026-12-01 10:55:33,Call to place market order to buy 300 units of symbol TSE:7974 
+2026-12-01 10:17:11,Order 3874596476 for symbol TSE:6857 has been executed at price 27830 for 200 units
+2026-12-01 10:08:00,Order 3874596476 successfully placed
+2026-12-01 10:08:00,Modify position for symbol TSE:6857 with TP 27835
+2026-12-01 10:07:54,Order 3874596145 for symbol TSE:6857 has been executed at price 28015 for 100 units
+2026-12-01 10:07:54,Call to place market order to sell 100 units of symbol TSE:6857 
+2026-12-01 09:52:44,Order 3874555202 for symbol TSE:6857 has been executed at price 27680 for 100 units
+2026-12-01 09:52:44,Call to place market order to sell 100 units of symbol TSE:6857 
+2026-12-01 09:46:51,Order 3874542991 for symbol OANDA:JP225YJPY has been executed at price 59659.0 for 10 units
+2026-12-01 09:46:51,Call to place market order to sell 10 units of symbol OANDA:JP225YJPY 
+2026-11-30 13:54:11,Order 3869931816 for symbol TSE:7867 has been executed at price 5195 for 100 units
+2026-11-30 13:54:11,Call to place market order to buy 100 units of symbol TSE:7867 
+2026-11-30 10:40:20,Order 3869383138 for symbol TSE:6857 has been executed at price 27500 for 100 units
+2026-11-30 10:40:20,Order 3869381509 successfully cancelled
+2026-11-30 10:40:20,Call to place market order to buy 100 units of symbol TSE:6857 
+2026-11-30 10:39:58,Order 3869381509 successfully placed
+2026-11-30 10:39:58,Modify position for symbol TSE:6857 with TP 27495
+2026-11-30 10:39:21,Order 3869379218 for symbol TSE:6857 has been executed at price 27610 for 100 units
+2026-11-30 10:39:21,Call to place market order to sell 100 units of symbol TSE:6857 
+2026-11-30 09:24:42,Order 3869133401 for symbol TSE:7974 has been executed at price 9065 for 300 units
+2026-11-30 09:24:42,Call to place market order to sell 300 units of symbol TSE:7974 
+2026-11-30 09:15:22,Order 3869104199 for symbol TSE:7974 has been executed at price 9047 for 300 units
+2026-11-30 09:15:22,Call to place market order to buy 300 units of symbol TSE:7974 
+2026-11-27 09:36:29,Order 3861139862 for symbol TSE:285A has been executed at price 7899 for 100 units
+2026-11-27 09:34:28,Order 3861139862 successfully placed
+2026-11-27 09:34:28,Modify position for symbol TSE:285A with TP 7900
+2026-11-27 09:34:20,Order 3861139652 for symbol TSE:285A has been executed at price 7976 for 100 units
+2026-11-27 09:34:20,Call to place market order to sell 100 units of symbol TSE:285A 
+2026-11-25 10:10:16,Order 3851918544 for symbol TSE:6857 has been executed at price 23700 for 100 units
+2026-11-25 10:10:16,Call to place market order to buy 100 units of symbol TSE:6857 
+2026-11-25 09:34:51,Order 3851825276 for symbol TSE:6857 has been executed at price 23930 for 100 units
