@@ -212,7 +212,7 @@ datetime_utc,datetime_jst,long_pct,short_pct,price_if_any,source
 2026-11-10 00:00:04,2026-11-10 09:00:04,51,49,4138.9,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-11-10 03:00:06,2026-11-10 12:00:06,52,48,4111.67,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-11-10 06:00:06,2026-11-10 15:00:06,53,47,4123.66,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
-2026-11-10 09:00:04,2026-11-10 18:00:04,52,48,4113.17,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
+2026-11-10 09:00:04,2026-11-10 18:00:04,52,48,,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-11-10 12:00:05,2026-11-10 21:00:05,56,44,4074.28,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-11-10 15:00:06,2026-11-11 00:00:06,60,40,4039.08,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-11-10 18:00:06,2026-11-11 03:00:06,59,41,4018.63,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
@@ -379,3 +379,4 @@ datetime_utc,datetime_jst,long_pct,short_pct,price_if_any,source
 2026-12-09 00:00:06,2026-12-09 09:00:06,50,50,3752.62,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-12-09 03:00:05,2026-12-09 12:00:05,50,50,3753.11,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-12-09 06:00:06,2026-12-09 15:00:06,48,52,3755.48,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
+2026-12-09 09:00:05,2026-12-09 18:00:05,47,53,3777.07,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
