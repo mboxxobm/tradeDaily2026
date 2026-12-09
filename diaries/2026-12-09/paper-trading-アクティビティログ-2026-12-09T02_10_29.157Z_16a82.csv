@@ -1,0 +1,95 @@
+日時,テキスト
+2026-12-09 11:10:15,Order 3912462287 for symbol TSE:4062 has been executed at price 5716 for 100 units
+2026-12-09 11:10:15,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-09 11:06:57,Order 3912449955 for symbol TSE:4062 has been executed at price 5756 for 100 units
+2026-12-09 11:06:57,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-09 10:51:18,Order 3912390700 for symbol TSE:4062 has been executed at price 5747 for 400 units
+2026-12-09 10:51:18,Call to place market order to sell 400 units of symbol TSE:4062 
+2026-12-09 10:44:27,Order 3912371816 successfully placed
+2026-12-09 10:44:27,Modify position for symbol TSE:1570 with SL 54440 and TP 55740
+2026-12-09 10:44:24,Order 3912371690 successfully placed
+2026-12-09 10:44:24,Modify position for symbol TSE:1570 with SL 54440
+2026-12-09 10:39:22,Order 3912357623 for symbol TSE:4062 has been executed at price 5694 for 100 units
+2026-12-09 10:39:22,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-09 10:39:20,Order 3912357506 for symbol TSE:4062 has been executed at price 5698 for 100 units
+2026-12-09 10:39:20,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-09 10:34:11,Order 3912342154 for symbol TSE:4062 has been executed at price 5744 for 100 units
+2026-12-09 10:34:11,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-09 10:30:43,Order 3912331387 for symbol TSE:4062 has been executed at price 5728 for 100 units
+2026-12-09 10:30:43,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-09 10:30:42,Order 3912331350 for symbol TSE:4062 has been executed at price 5728 for 100 units
+2026-12-09 10:30:42,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-09 10:25:11,Order 3912315439 for symbol TSE:6976 has been executed at price 7588 for 100 units
+2026-12-09 10:25:11,Call to place market order to buy 100 units of symbol TSE:6976 
+2026-12-09 10:25:05,Order 3912315085 for symbol TSE:285A has been executed at price 9344 for 100 units
+2026-12-09 10:25:05,Call to place market order to buy 100 units of symbol TSE:285A 
+2026-12-09 10:20:10,Order 3912298183 for symbol TSE:4062 has been executed at price 5680 for 100 units
+2026-12-09 10:20:10,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-09 09:23:28,Order 3912129233 for symbol TSE:1570 has been executed at price 54790 for 100 units
+2026-12-09 09:23:28,Call to place market order to buy 100 units of symbol TSE:1570 
+2026-12-09 09:21:44,Order 3912123309 for symbol TSE:4062 has been executed at price 5710 for 2000 units
+2026-12-09 09:21:44,Order 3912120881 successfully cancelled
+2026-12-09 09:21:44,Order 3912120767 successfully cancelled
+2026-12-09 09:21:44,Call to place market order to sell 2000 units of symbol TSE:4062 
+2026-12-09 09:20:48,Order 3912120881 successfully placed
+2026-12-09 09:20:47,Modify position for symbol TSE:4062 with SL 5588 and TP 5758
+2026-12-09 09:20:44,Order 3912120767 successfully placed
+2026-12-09 09:20:44,Modify position for symbol TSE:4062 with SL 5588
+2026-12-09 09:20:30,Order 3912120241 for symbol TSE:4062 has been executed at price 5655 for 1000 units
+2026-12-09 09:20:30,Call to place market order to buy 1000 units of symbol TSE:4062 
+2026-12-09 09:18:12,Order 3912115020 for symbol TSE:4062 has been executed at price 5664 for 1000 units
+2026-12-09 09:18:12,Call to place market order to buy 1000 units of symbol TSE:4062 
+2026-12-09 09:18:10,Order 3912114940 for symbol TSE:4062 has been executed at price 5658 for 400 units
+2026-12-09 09:18:10,Call to place market order to buy 400 units of symbol TSE:4062 
+2026-12-09 09:07:55,Order 3912085609 for symbol TSE:1570 has been executed at price 54360 for 100 units
+2026-12-09 09:07:55,Call to place market order to buy 100 units of symbol TSE:1570 
+2026-12-08 15:09:10,Order 3908058414 for symbol TSE:285A has been executed at price 9897 for 100 units
+2026-12-08 15:09:10,Call to place market order to sell 100 units of symbol TSE:285A 
+2026-12-08 15:08:58,Order 3908057998 for symbol TSE:6976 has been executed at price 7668 for 100 units
+2026-12-08 15:08:58,Call to place market order to sell 100 units of symbol TSE:6976 
+2026-12-08 15:08:50,Order 3908057770 for symbol TSE:6525 has been executed at price 5600 for 200 units
+2026-12-08 15:08:50,Order 3908029749 successfully cancelled
+2026-12-08 15:08:50,Call to place market order to sell 200 units of symbol TSE:6525 
+2026-12-08 14:57:29,Order 3908031209 for symbol TSE:6525 has been executed at price 5605 for 100 units
+2026-12-08 14:57:29,Call to place market order to buy 100 units of symbol TSE:6525 
+2026-12-08 14:56:48,Order 3908029749 successfully placed
+2026-12-08 14:56:48,Modify position for symbol TSE:6525 with TP 5627
+2026-12-08 14:56:39,Order 3908029413 for symbol TSE:6525 has been executed at price 5608 for 100 units
+2026-12-08 14:56:39,Call to place market order to buy 100 units of symbol TSE:6525 
+2026-12-08 11:30:18,Order 3907362150 for symbol OANDA:JP225YJPY has been executed at price 59396.6 for 30 units
+2026-12-08 11:30:18,Order 3907362417 successfully cancelled
+2026-12-08 11:04:01,Order 3907362417 successfully placed
+2026-12-08 11:04:01,Modify position for symbol OANDA:JP225YJPY with SL 59398.7 and TP 58435.7
+2026-12-08 11:03:56,Order 3907362150 successfully placed
+2026-12-08 11:03:56,Modify position for symbol OANDA:JP225YJPY with SL 59398.7
+2026-12-08 10:17:08,Order 3907221334 for symbol TSE:4062 has been executed at price 5632 for 100 units
+2026-12-08 10:17:08,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 10:10:51,Order 3907200269 for symbol TSE:4062 has been executed at price 5595 for 100 units
+2026-12-08 10:10:51,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 10:07:51,Order 3907191627 for symbol TSE:4062 has been executed at price 5570 for 100 units
+2026-12-08 10:07:51,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 10:07:48,Order 3907191492 for symbol TSE:4062 has been executed at price 5564 for 100 units
+2026-12-08 10:07:48,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 10:06:05,Order 3907186399 for symbol OANDA:JP225YJPY has been executed at price 58764.6 for 10 units
+2026-12-08 10:06:05,Call to place market order to sell 10 units of symbol OANDA:JP225YJPY 
+2026-12-08 09:53:58,Order 3907147087 for symbol TSE:4062 has been executed at price 5702 for 100 units
+2026-12-08 09:53:58,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 09:46:12,Order 3907120271 for symbol TSE:4062 has been executed at price 5745 for 100 units
+2026-12-08 09:46:12,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-08 09:46:10,Order 3907120214 for symbol TSE:4062 has been executed at price 5747 for 100 units
+2026-12-08 09:46:10,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-08 09:44:52,Order 3907116654 for symbol TSE:4062 has been executed at price 5695 for 100 units
+2026-12-08 09:44:52,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 09:38:42,Order 3907092539 for symbol TSE:4062 has been executed at price 5755 for 200 units
+2026-12-08 09:38:42,Call to place market order to buy 200 units of symbol TSE:4062 
+2026-12-08 09:33:59,Order 3907077343 for symbol TSE:4062 has been executed at price 5700 for 100 units
+2026-12-08 09:33:59,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 09:33:58,Order 3907077309 for symbol TSE:4062 has been executed at price 5696 for 100 units
+2026-12-08 09:33:58,Call to place market order to sell 100 units of symbol TSE:4062 
+2026-12-08 09:33:57,Order 3907077253 for symbol TSE:4062 has been executed at price 5706 for 300 units
+2026-12-08 09:33:57,Call to place market order to sell 300 units of symbol TSE:4062 
+2026-12-08 09:32:33,Order 3907073422 for symbol TSE:4062 has been executed at price 5736 for 100 units
+2026-12-08 09:32:33,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-08 09:22:40,Order 3907043693 for symbol TSE:4062 has been executed at price 5721 for 100 units
+2026-12-08 09:22:40,Call to place market order to buy 100 units of symbol TSE:4062 
+2026-12-08 09:21:38,Order 3907040757 for symbol TSE:4062 has been executed at price 5773 for 100 units
