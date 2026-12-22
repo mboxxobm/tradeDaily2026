@@ -55,3 +55,4 @@ date_utc,time_utc,datetime_jst,long_pct,short_pct,price_if_any,source
 2026-12-17,00:00:04,2026-12-17 09:00:04,56,44,3660.41,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-12-18,00:00:06,2026-12-18 09:00:06,55,45,3690.61,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
 2026-12-21,00:00:05,2026-12-21 09:00:05,52,48,3674.11,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
+2026-12-22,00:00:04,2026-12-22 09:00:04,54,46,3624.17,"forexsentiment.live /api/chart-bars.php tf=H1 (r, ra); price=open of H1 bar containing read"
